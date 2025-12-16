@@ -1,0 +1,10 @@
+services:
+  db:
+    image: postgres:16
+    container_name: visionia-db
+    environment:
+      POSTGRES_DB: visionia
+      POSTGRES_USER: visionia
+      POSTGRES_PASSWORD: visionia
+    ports:
+      - "5432:5432"

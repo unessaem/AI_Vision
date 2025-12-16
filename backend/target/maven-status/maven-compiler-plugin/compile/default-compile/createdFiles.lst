@@ -1,0 +1,12 @@
+com\visionia\model\AnalysisResult.class
+com\visionia\model\AnalysisResult$AnalysisResultBuilder.class
+com\visionia\dto\AiPredictResponse.class
+com\visionia\service\AnalysisService$1.class
+com\visionia\repository\AnalysisResultRepository.class
+com\visionia\controller\AnalysisController.class
+com\visionia\service\AiClient$1.class
+com\visionia\VisionIaApplication.class
+com\visionia\service\AiClient.class
+com\visionia\service\StorageService.class
+com\visionia\dto\AnalyzeResponse.class
+com\visionia\service\AnalysisService.class

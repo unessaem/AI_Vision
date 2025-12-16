@@ -1,0 +1,9 @@
+C:\Ai Vision\backend\src\main\java\com\visionia\controller\AnalysisController.java
+C:\Ai Vision\backend\src\main\java\com\visionia\dto\AiPredictResponse.java
+C:\Ai Vision\backend\src\main\java\com\visionia\dto\AnalyzeResponse.java
+C:\Ai Vision\backend\src\main\java\com\visionia\model\AnalysisResult.java
+C:\Ai Vision\backend\src\main\java\com\visionia\repository\AnalysisResultRepository.java
+C:\Ai Vision\backend\src\main\java\com\visionia\service\AiClient.java
+C:\Ai Vision\backend\src\main\java\com\visionia\service\AnalysisService.java
+C:\Ai Vision\backend\src\main\java\com\visionia\service\StorageService.java
+C:\Ai Vision\backend\src\main\java\com\visionia\VisionIaApplication.java
